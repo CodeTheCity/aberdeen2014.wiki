@@ -1,0 +1,1 @@
+![Code The City Aberdeen 2014](http://codethecity.org/img/aberdeenbadge.png)
