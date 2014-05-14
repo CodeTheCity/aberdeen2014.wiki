@@ -43,16 +43,16 @@ Ideally do this as a global or europe level tool for sharing, with a 'city' leve
  
 ## Core Tasks / Team
 
-Coder - data layer for consuming existing calendar and creating subsets
-Coder / designer - work on the web app to create curated calendars
-Any - work on example curated lists for demo
+- Coder - data layer for consuming existing calendar and creating subsets
+- Coder / designer - work on the web app to create curated calendars
+- Any - work on example curated lists for demo
 
 ## Tech Notes
 
 Focus on URL structure from the start...
 
-events.codethecity.org/scotland/aberdeen
-events.codethecity.org/scotland/aberdeen/geekprimarykids
+- events.codethecity.org/scotland/aberdeen
+- events.codethecity.org/scotland/aberdeen/geekprimarykids
 
-events.codethecity.org/u/steve/ukmakerfairs
-events.codethecity.org/u/steve/ukopendata
+- events.codethecity.org/u/steve/ukmakerfairs
+- events.codethecity.org/u/steve/ukopendata
