@@ -53,6 +53,5 @@ Focus on URL structure from the start...
 
 - events.codethecity.org/scotland/aberdeen
 - events.codethecity.org/scotland/aberdeen/geekprimarykids
-
 - events.codethecity.org/u/steve/ukmakerfairs
 - events.codethecity.org/u/steve/ukopendata
