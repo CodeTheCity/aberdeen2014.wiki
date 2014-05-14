@@ -1,0 +1,19 @@
+Aberdeen City Council, in common with other local authorities are required to provide translation and interpreting services. This is done through using freelance translators.
+
+At present this is a manual process. 
+
+We have a 'register' of many translators who can translate between specific languages.
+
+We get 1000s of requests per year to provide a translation service.
+
+There is opportunity to set up a web based system and process which would enable council staff to 
+* add approved translators, their email addresses, and their competent languages
+* add items of work (eg translate a 20 page document from English to German) with timescales within which it is needed
+* have the system alert translators, whose skills match the language requirements, by email to say that the work is available
+* allow the translators to claim the work on a first-come first-served basis
+
+Other system requirements to follow.
+
+Any system should be made available as open source for use by other authorities.
+
+
