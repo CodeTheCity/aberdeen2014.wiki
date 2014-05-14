@@ -1,6 +1,6 @@
 Aberdeen City Council, in common with other local authorities are required to provide translation and interpreting services. This is done through using freelance translators.
 
-At present this is a manual process. 
+At present this is a manual and inefficient process. 
 
 We have a 'register' of many translators who can translate between specific languages.
 
