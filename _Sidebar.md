@@ -1,2 +1,2 @@
 - [Project Ideas](https://github.com/CodeTheCity/aberdeen2014/wiki/Project-Ideas) 
- - [Curated Calendars](/Project-Idea---Curated-Calendars) 
+ - [Curated Calendars](Project-Idea---Curated-Calendars) 
