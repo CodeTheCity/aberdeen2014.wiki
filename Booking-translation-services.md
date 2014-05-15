@@ -14,7 +14,7 @@ There is opportunity to set up a web based system and process which would enable
 * add items of work (eg translate a 20 page document from English to German) with timescales within which it is needed
 * have the system alert translators, whose skills match the language requirements, by email to say that the work is available
 * allow the translators to claim the work on a first-come first-served basis
- We don't want another [https://www.youtube.com/watch?v=G6D1YI-41ao(Hungarian Phrasebook)]!
+ We don't want another Hungarian Phrasebook: [https://www.youtube.com/watch?v=G6D1YI-41ao]
 
 Other system requirements to follow.
 ## Pre-requisites
