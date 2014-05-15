@@ -12,7 +12,7 @@ The closing presentation took the form of a walk around the city centre listenin
 
 Taking inspiration from this starting point, create a more refined version of this system, and include controls over the type of information to be played / displayed.
 
-Make use of recently released OGD relating to sites of historic interest etc... Possibly through text-to-speech.
+Make use of recently released OGD relating to sites of historic interest etc... Possibly through text-to-speech. This could make this interesting information available to a wider audience, and improve engagement with surroundings.
 
 ## Notes
 
