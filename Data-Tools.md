@@ -9,3 +9,8 @@ A list of data tools that may be of use during Code the City Aberdeen 2014
 
 - [example](http://example) - brief description
 - [example](http://example) - brief description
+
+
+## Useful links
+
+- [civic exchange](http://civicexchange.eu/)
