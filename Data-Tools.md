@@ -16,5 +16,11 @@ A list of data tools that may be of use during Code the City Aberdeen 2014
 
 ## Useful links
 
-- [civic exchange](http://civicexchange.eu/)
+- [Aberdeen City Council's Open Data repository](http://www.aberdeencity.gov.uk/open_data/open_data_home.asp)
+- [Appsterdam](http://appsterdam.rs/) - Amsterdam's Open Data Community 
+- [API Commons](http://apicommons.org/) - A place to publish Open APIs
+- [City SDK[(http://www.citysdk.eu/about-the-project/)
+- [Civic Exchange](http://civicexchange.eu/)
+- [CKAN](http://ckan.org/_ - an open source enterprise class Open Data platform used by many EU cities
 - [council toolkit](http://counciltoolkit.org/)
+- [GTFS](https://developers.google.com/transit/gtfs/) - the General Transit Feed Specification
