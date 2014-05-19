@@ -7,7 +7,7 @@ A list of data sources that may be of use during Code the City Aberdeen 2014
 - [Glasgow Open Data](http://data.glasgow.gov.uk/) 
 - [Openly Local Entry For Aberdeen City](http://openlylocal.com/councils/37-Aberdeen-City-Council)
 - [Scottish Indexes of Multiple Deprivation] (http://simd.opendatascotland.org/releases/2012/councils) - exemplary Linked Open Data site for Scotland, including a [tutorial](http://schools.opendatascotland.org/introduction)
-[SmartJourney](http://data.smartjourney.co.uk/) - data from the SmartJourney site.
+- [SmartJourney](http://data.smartjourney.co.uk/) - data from the SmartJourney site.
 
 
 
