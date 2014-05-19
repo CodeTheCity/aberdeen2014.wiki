@@ -2,5 +2,5 @@
 - [Data tools](https://github.com/CodeTheCity/aberdeen2014/wiki/Data-Tools) 
 - [Project ideas](https://github.com/CodeTheCity/aberdeen2014/wiki/Project-Ideas) 
  - [ACH13 walkabout v2](https://github.com/CodeTheCity/aberdeen2014/wiki/ACH13-Walkabout-App-extension)
- - [Book translation](https://github.com/CodeTheCity/aberdeen2014/wiki/Booking-translation-services)
+ - [Booking translators](https://github.com/CodeTheCity/aberdeen2014/wiki/Booking-translation-services)
  - [Curated calendars](https://github.com/CodeTheCity/aberdeen2014/wiki/Project-Idea---Curated-Calendars) 
