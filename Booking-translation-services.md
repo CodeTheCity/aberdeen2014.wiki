@@ -18,7 +18,7 @@ There is opportunity to set up a web based system and process which would enable
 We don't want another Hungarian Phrasebook: [https://www.youtube.com/watch?v=G6D1YI-41ao]
 
 ##Value Adds
-*We could allow translators to initiate sign-ups.
+* We could allow translators to initiate sign-ups.
 * We could allow the public to find their own translators from the pool (and negotiate a price for work) so generate further income for translators
 * We could have some sort of pro-bono community payback system.
 
