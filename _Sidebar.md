@@ -5,4 +5,4 @@
  - [Booking translators](https://github.com/CodeTheCity/aberdeen2014/wiki/Booking-translation-services)
  - [Curated calendars](https://github.com/CodeTheCity/aberdeen2014/wiki/Project-Idea---Curated-Calendars) 
  - [Maximising the use of community centres] (https://github.com/CodeTheCity/aberdeen2014/wiki/Maximising-the-use-of-Community-Facilities)
-- [Sport and Activities Timetables](https://github.com/CodeTheCity/aberdeen2014/wiki/Sport-and-Activities-Timetables)
+ - [Sport and Activities Timetables](https://github.com/CodeTheCity/aberdeen2014/wiki/Sport-and-Activities-Timetables)
