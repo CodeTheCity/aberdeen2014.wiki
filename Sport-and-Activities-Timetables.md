@@ -9,8 +9,8 @@ Can we identify what questions sport facilities users might pose, such as
 
 Once we have them can we identify a hack to 
 1. Scrape the timetables and associated info into an open data repository
-2. Ensure that the scraping continues to work over time, alerts us if it fails, and re-runs daily to keep the data up to date
-3. create a user interface to allow users to easily answer those questions. 
+1. Ensure that the scraping continues to work over time, alerts us if it fails, and re-runs daily to keep the data up to date
+1. create a user interface to allow users to easily answer those questions. 
 
 ## Bonus activities
 * Using and linking with the list of [sports venues here](http://www.aberdeencity.gov.uk/open_data/leisure_culture.asp) -making sure that it is up to date.
