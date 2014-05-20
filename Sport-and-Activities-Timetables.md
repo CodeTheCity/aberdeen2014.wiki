@@ -11,3 +11,10 @@ Once we have them can we identify a hack to
 a) Scrape the timetables and associated info into an open data repository
 b) Ensure that the scraping continues to work over time, alerts us if it fails, and re-runs daily to keep the data up to date
 c) create a user interface to allow users to easily answer those questions. 
+
+## Bonus activities
+* Using and linking with the list of [sports venues here](http://www.aberdeencity.gov.uk/open_data/leisure_culture.asp) -making sure that it is up to date.
+* Integrating with Aberdeen Aquatics timetable 
+* Integrating with other sports activities other than council ones.
+
+
