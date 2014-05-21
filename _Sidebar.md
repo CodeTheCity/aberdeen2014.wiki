@@ -4,5 +4,6 @@
  - [ACH13 walkabout v2](https://github.com/CodeTheCity/aberdeen2014/wiki/ACH13-Walkabout-App-extension)
  - [Booking translators](https://github.com/CodeTheCity/aberdeen2014/wiki/Booking-translation-services)
  - [Curated calendars](https://github.com/CodeTheCity/aberdeen2014/wiki/Project-Idea---Curated-Calendars) 
+ - [Health Opportunities]( https://github.com/CodeTheCity/aberdeen2014/wiki/Health-Opportunities )
  - [Maximising the use of community centres] (https://github.com/CodeTheCity/aberdeen2014/wiki/Maximising-the-use-of-Community-Facilities)
  - [Sport and Activities Timetables](https://github.com/CodeTheCity/aberdeen2014/wiki/Sport-and-Activities-Timetables)
