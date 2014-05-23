@@ -1,6 +1,4 @@
-Code The City Aberdeen Schedule
-
-This is the current draft schedule, it is subject to change 
+## Code The City Aberdeen Schedule
 
 ## Saturday 21st June
 
@@ -61,4 +59,4 @@ On the Saturday we'd like to take a group photo for the codethecity website, as 
 Our prizes are as likely to be for 'best use of a rubber chicken' as they are for 'best use of an API' - we just want to reward participation of all kinds.  
 
 ### I have more questions!
-If you have any further questions please contact us on twitter @codethecity or email steve@refreshaberdeen.com and we'll be delighted to help.
+If you have any further questions please contact us on twitter [@codethecity](http://twitter.com/codethecity) or email [steve@refreshaberdeen.com](mailto:steve@refreshaberdeen.com) and we'll be delighted to help.
