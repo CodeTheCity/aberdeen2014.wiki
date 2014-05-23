@@ -50,7 +50,7 @@ At various points through the weekend we have scheduled a round of lightening up
 
 ### How do final presentations work?
 On Sunday afternoon we have final presentations, here each team will show the rest of the group what they have created. These can be longer than the lightening updates - around 10 minutes. The ideal final presentation walks us through the thinking behind the project, what has been accomplished, and what is left to do. Leaving an easy path for others to pick up the project really improves the chances that someone will do.
-Presentations can be really simple. Just tell us what you have done all weekend. If you have paper prototypes, on screen prototypes, or something else we'd love to see it.
+Presentations can be really simple. Just tell us what you have done all weekend. If you have paper prototypes, on screen prototypes, or something else we'd love to see them.
 
 ### Group photo?
 On the Saturday we'd like to take a group photo for the codethecity website, as you'll be the first codethecity alumni group it seems appropriate. Participation is entirely optional.
