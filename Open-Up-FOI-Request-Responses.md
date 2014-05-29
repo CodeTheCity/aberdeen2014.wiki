@@ -9,8 +9,9 @@ You can see it here: [http://www.aberdeencity.gov.uk/council_government/dp_foi/f
 ## Opportunity
 
 * set up a robust mechanism to scrape the contents, and store the output
-* add metatata - or allow crowdsourcing of metata to allow better context of the responses
+* add metatata - or allow crowdsourcing of metata - to allow better contextualising of the responses
 * create a web interface to search and navigate through the responses
+* set the scraping to run daily and alert someone if it breaks
 
 ## Bonus points
 * create an API allowing additional functionality or data re-use
