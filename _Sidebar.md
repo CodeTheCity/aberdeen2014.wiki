@@ -9,3 +9,4 @@
  - [Sport and Activities Timetables](https://github.com/CodeTheCity/aberdeen2014/wiki/Sport-and-Activities-Timetables)
  - [The Internet of Things / Everything](https://github.com/CodeTheCity/aberdeen2014/wiki/Internet-Of-Things)
 - [Schedule](https://github.com/CodeTheCity/aberdeen2014/wiki/Schedule)
+- [Service design tools](https://github.com/CodeTheCity/aberdeen2014/wiki/Service-Design-Tools)
