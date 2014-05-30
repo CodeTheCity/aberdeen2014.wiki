@@ -2,7 +2,7 @@ A list of data tools that may be of use during Code the City Aberdeen 2014
 
 ## Data processing
 
-- [Peter Winstanley's Data Tutorials](https://github.com/pwin/Hackdays) - A collection of very useful tutorials in using javascript tools such as [Simile Exhibit V2](http://www.simile-widgets.org/exhibit/) to navigate, visualise, and repurpose data sources including APIs, JSON, Sparql
+- [Simile Exhibit V2](http://www.simile-widgets.org/exhibit/) -  navigate, visualise, and repurpose data sources including APIs, JSON, Sparql. (see the tutorial page on how to use this)
 
 
 ## Scraping and other data acquisition
