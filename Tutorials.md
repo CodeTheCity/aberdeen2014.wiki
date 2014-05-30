@@ -5,3 +5,4 @@ Some great free online resources to help you prepare for an awesome hack weekend
 * [Linked Data Tutorials](http://linkeddata.org/guides-and-tutorials)
 * [OpenData Scotland - working with Open Data](http://schools.opendatascotland.org/)
 * [How to scrape any website for fun - with Scrapy](http://www.slideshare.net/antonrifco/how-to-scrap-websites-content-using-scrapytutorial-of-how-to-scrape-crawling-websites-content-using-scrapy-python)
+* [Peter Winstanley's Data Tutorials](https://github.com/pwin/Hackdays) - A collection of very useful tutorials in using javascript tools such as [Simile Exhibit V2](http://www.simile-widgets.org/exhibit/) to navigate, visualise, and repurpose data sources including APIs, JSON, Sparql
