@@ -5,6 +5,7 @@
 ### Morning
 - 08:00 Doors open, coffee and pastries
 - 09:00 Welcome and introductions
+- 09:20 Lightning Talks (eg Open Data)
 - 09:30 Project discussion and team formation
 - 10:00 Get started!
 
