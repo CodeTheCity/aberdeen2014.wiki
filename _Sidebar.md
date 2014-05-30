@@ -1,3 +1,4 @@
+- [Wiki Home](https://github.com/CodeTheCity/aberdeen2014/wiki)
 - [Data sources](https://github.com/CodeTheCity/aberdeen2014/wiki/Data-Sources) 
 - [Data tools](https://github.com/CodeTheCity/aberdeen2014/wiki/Data-Tools) 
 - [Project ideas](https://github.com/CodeTheCity/aberdeen2014/wiki/Project-Ideas) 
