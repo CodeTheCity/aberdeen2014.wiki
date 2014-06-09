@@ -18,3 +18,5 @@ Make use of recently released OGD relating to sites of historic interest etc... 
 
 The original concept was to avoid the need for server side provision. By defining a set of tags that would be used to collect content - publishers would publish on sites like Flickr and Soundcloud, and the app would perform the search and selection all within the app.
 This avoids maintenance costs, hosting costs, and greatly improves the potential for remixed / repurposed versions of the app.
+
+We also talked about making a companion app that would make it easy for the public to create and upload content.  The app should allow the user to create photos, videos, audio and text and upload these to the relevant site with the correct tags and geo-location data so it can be picked up and consumed by the original app
