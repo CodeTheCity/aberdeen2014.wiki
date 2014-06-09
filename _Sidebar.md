@@ -7,6 +7,7 @@
  - [Booking translators](https://github.com/CodeTheCity/aberdeen2014/wiki/Booking-translation-services)
  - [Car parking and congestion](https://github.com/CodeTheCity/aberdeen2014/wiki/Car-Parking-and-congestion)
  - [Curated calendars](https://github.com/CodeTheCity/aberdeen2014/wiki/Project-Idea---Curated-Calendars) 
+ - [Doric translator](https://github.com/CodeTheCity/aberdeen2014/wiki/Doric-Translator)
  - [Health Opportunities]( https://github.com/CodeTheCity/aberdeen2014/wiki/Health-Opportunities )
  - [Maximising the use of community centres] (https://github.com/CodeTheCity/aberdeen2014/wiki/Maximising-the-use-of-Community-Facilities)
  - [Open Up FOI responses](https://github.com/CodeTheCity/aberdeen2014/wiki/Open-Up-FOI-Request-Responses)
