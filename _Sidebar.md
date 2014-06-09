@@ -13,6 +13,7 @@
  - [Open Up FOI responses](https://github.com/CodeTheCity/aberdeen2014/wiki/Open-Up-FOI-Request-Responses)
  - [Sport and Activities Timetables](https://github.com/CodeTheCity/aberdeen2014/wiki/Sport-and-Activities-Timetables)
  - [The Internet of Things / Everything](https://github.com/CodeTheCity/aberdeen2014/wiki/Internet-Of-Things)
+ - [Tourist info / What's On App](https://github.com/CodeTheCity/aberdeen2014/wiki/Tourist-info---What%27s-On)
 - [Schedule](https://github.com/CodeTheCity/aberdeen2014/wiki/Schedule)
 - [Service design tools](https://github.com/CodeTheCity/aberdeen2014/wiki/Service-Design-Tools)
 - [Tutorials](https://github.com/CodeTheCity/aberdeen2014/wiki/Tutorials)
