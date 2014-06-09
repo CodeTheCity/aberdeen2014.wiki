@@ -6,7 +6,10 @@ There are already a number of websites dedicated to the dialect of the North Eas
 
 It would be nice to have this available in your pocket on the move.  
 
-Bonus points for translating back from Doric to English, although realise this has many challenges given how hard it is to spell some of the Doric words correctly.
+## Bonus points
+* automatically render other websites (eg City Council or Aberdeenshire Council) into Doric,
+* translating back from Doric to English, although this has many challenges given how hard it is to spell some of the Doric words correctly.
+
 
 ## Fun ranking
 High
