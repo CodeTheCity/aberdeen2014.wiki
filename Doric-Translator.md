@@ -1,6 +1,6 @@
 ## The challenge
 
-There doesn't appear to be one single authoritative online doric dictionary. 
+There doesn't appear to be one single authoritative online Doric dictionary. 
 
 There are already a number of websites dedicated to the dialect of the North East, including this popular translating website [http://doricphrases.com/scottish-translator.php](http://doricphrases.com/scottish-translator.php)  which has a partial and slightly random [A-Z](http://doricphrases.com/phrases.php?p=1).
 
