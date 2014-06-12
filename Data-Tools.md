@@ -3,7 +3,7 @@ A list of data tools that may be of use during Code the City Aberdeen 2014
 ## Data processing
 
 - [Simile Exhibit V2](http://www.simile-widgets.org/exhibit/) -  navigate, visualise, and repurpose data sources including APIs, JSON, Sparql. (see the tutorial page on how to use this)
-
+- [Data Refine](http://openrefine.org/)  - used to be Google Refine. Very useful, very powerful. Watch the tutorial videos.
 
 ## Scraping and other data acquisition
 
@@ -23,3 +23,6 @@ A list of data tools that may be of use during Code the City Aberdeen 2014
 - [CKAN](http://ckan.org/) - an open source enterprise class Open Data platform used by many EU cities
 - [council toolkit](http://counciltoolkit.org/)
 - [GTFS](https://developers.google.com/transit/gtfs/) - the General Transit Feed Specification
+
+## Data visualisation
+ - [RAW - built on D3](http://raw.densitydesign.org/)
