@@ -1,6 +1,6 @@
 ## Situation
 
-A lot of services are provided in the form of events, both one off and regular. ACC currently publishes a detailed, rich calendar of events for the city. This involves a QA step to ensure quality and legitimacy of entries creating a high quality data set. It is published on the homepage of the council website. 
+A lot of services are provided in the form of events, both one off and regular. ACC currently publishes [a detailed, rich calendar of events for the city](http://www.aberdeencity.gov.uk/xev_Event.asp). This involves a QA step to ensure quality and legitimacy of entries creating a high quality data set. It is published on the homepage of the council website and the content [made available as RSS](http://www.aberdeencity.gov.uk/accapps/rss/EventRSS.aspx).
 
 ## Opportunity
 
@@ -23,11 +23,12 @@ Andy is a fan of 'off tv' comedians and curates a calendar of comedy shows in th
 
 Create a tool which allows anyone (with any level of computer literacy) to create a filtered subset of the main calendar.
 
-This could be acheived through a basic web app, and can be augmented with a mailing list to remind curators to update / send them events with certain categories / give suggestions.
+This could be achieved through a basic web app, and can be augmented with a mailing list to remind curators to update / send them events with certain categories / give suggestions.
 
-These calendars should be sharable on blogs, twitter, synced to outlook/ google calendar etc... and be available though a friendly perm url / feed. 
+These calendars should be shareable on blogs, twitter, synced to outlook/ google calendar etc... and be available though a friendly perm url / feed. 
 
 ## Extensions
+Suggest some.
 
 ### Meta data
 
@@ -39,7 +40,7 @@ If people subscribe to my list of nature events they might tell ME about an even
 
 ### Global layer
 
-Ideally do this as a global or europe level tool for sharing, with a 'city' level tool for master calendar management and a 'citizen' level tool for curating and publishing? Then if I want to publish a 'sci-fi signings' or 'maker fair' calendar I can poll all the calendars in london / uk / europe for events without having to worry about individual councils different open data formats.
+Ideally do this as a global or Europe level tool for sharing, with a 'city' level tool for master calendar management and a 'citizen' level tool for curating and publishing? Then if I want to publish a 'sci-fi signings' or 'maker fair' calendar I can poll all the calendars in London / UK / Europe for events without having to worry about individual councils different open data formats.
  
 ## Core Tasks / Team
 
