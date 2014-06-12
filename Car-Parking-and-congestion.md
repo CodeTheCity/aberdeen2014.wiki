@@ -1,5 +1,6 @@
 ## The Challenge
-We often hear that car parking in Aberdeen is a big issue. One solution to that is to make parking easier. Another would be to encourage greener transport and reduce the number of cars in the city centre.
+We often hear that car parking in Aberdeen is a big issue. One solution to that is to make parking easier. 
+(And, of course, another would be to encourage greener transport and reduce the number of cars in the city centre.)
 
 ## The background
 Car parking data is collected for both local-authority operated car-parks and private ones at the major shopping centres (Trinity Centre, Bon Accord Centre and Union Square) and it is used on some of the info signs around the city.
