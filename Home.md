@@ -2,4 +2,6 @@
 
 Here you will find project ideas, data resources, and links to tools, tutorials and projects that may be useful during the weekend.
 
-We've also drafted a [schedule](https://github.com/CodeTheCity/aberdeen2014/wiki/Schedule) for the two days. This may change - but the general shape of the weekend is almost there.
+[The Schedule](https://github.com/CodeTheCity/aberdeen2014/wiki/Schedule) for the two days is outlined here.
+
+[Documenting the event](https://github.com/CodeTheCity/aberdeen2014/wiki/Documenting-the-event) helps us share what we did, and helps us plan other events.
