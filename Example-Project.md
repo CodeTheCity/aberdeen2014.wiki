@@ -9,7 +9,7 @@ A very brief overview of what the idea is, including a link to the project idea 
 - Name, Twitter/similar, one line bio
 - Name, Twitter/similar, one line bio
 
-## Progress
+## Progress Log
 - formed idea
 - created some personas [link](#)
 
