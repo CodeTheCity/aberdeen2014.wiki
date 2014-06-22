@@ -28,7 +28,7 @@
 
 #10:00 Lightening updates 
 
-- 09:15 Back to work
+- 10:15 Back to work
 
 ### Lunch
 - 12:00 Buffet lunch arrives
