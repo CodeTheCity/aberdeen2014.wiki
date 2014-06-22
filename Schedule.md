@@ -25,7 +25,9 @@
 
 ### Morning
 - 08:00 Doors open, more coffee and pastries
-- 09:00 Lightening updates 
+
+#10:00 Lightening updates 
+
 - 09:15 Back to work
 
 ### Lunch
