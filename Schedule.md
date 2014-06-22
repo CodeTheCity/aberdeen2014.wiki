@@ -35,7 +35,8 @@
 
 ### Afternoon
 - 13:00 Back to work
-- 15:00	Final presentations
+
+#15:00	Final presentations
 
 ### Close
 - 16:00 Thank you, prize giving
