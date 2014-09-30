@@ -3,7 +3,7 @@
 - [Data sources](https://github.com/CodeTheCity/aberdeen2014/wiki/Data-Sources) 
 - [Data tools](https://github.com/CodeTheCity/aberdeen2014/wiki/Data-Tools) 
 - **Projects**
-- [FOIAwiki] (https://github.com/CodeTheCity/aberdeen2014/wiki/FOIAwiki)
+ - [FOIAwiki] (https://github.com/CodeTheCity/aberdeen2014/wiki/FOIAwiki)
  - [Match The City #matchthecity](https://github.com/CodeTheCity/aberdeen2014/wiki/Match-The-City)
 - [Project ideas](https://github.com/CodeTheCity/aberdeen2014/wiki/Project-Ideas) 
  - [ACH13 walkabout v2](https://github.com/CodeTheCity/aberdeen2014/wiki/ACH13-Walkabout-App-extension)
